@@ -1,0 +1,21 @@
+# Simple Expense Tracker Program
+# This program helps the user track expenses and calculates the total.
+
+print("Welcome to the Expense Tracker!")
+print("Enter all of your expenses for the day.")
+print("Type 'done' when you are finished.\n")
+
+total = 0
+
+while True:
+    expense = input("Enter an expense amount: ")
+
+    if expense.lower() == "done":
+        break
+
+    try:
+        total += float(expense)
+    except ValueError:
+        print("Invalid input. Please enter a number or 'done'.")
+
+print(f"\nYour total spending today is: ${total:.2f}")
